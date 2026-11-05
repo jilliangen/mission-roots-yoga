@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mission Roots Yoga</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <h1>Mission Roots Yoga</h1>
+    <p><em>A community space for yoga practice in San Francisco</em></p>
+
+    <hr>
+
+    <h2>About</h2>
+    <p>Mission Roots Yoga is a nonprofit yoga community dedicated to making Ashtanga yoga accessible to all. We offer Modified Primary, Led Full Primary, and Mysore classes in a supportive, inclusive environment.</p>
+    <p>Whether you're new to yoga or have an established practice, you're welcome here.</p>
+
+    <hr>
+
+    <h2>Schedule</h2>
+
+    <h3>Weekly Classes</h3>
+    <ul>
+      <li><b>Monday</b> — Ashtanga Modified Primary, 7:00 - 8:15am</li>
+      <li><b>Friday</b> — Ashtanga Modified Primary, 7:00 - 8:15am</li>
+    </ul>
+
+    <h3>Monthly Pop-ups</h3>
+    <ul>
+      <li><b>Wednesday</b> (once a month) — Mysore, 7:00 - 9:00am</li>
+      <li><b>Sunday</b> (once a month) — Led Full Primary, 9:00 - 11:00am</li>
+    </ul>
+    <p><i>Check the calendar for specific dates.</i></p>
+
+    <h3>Calendar</h3>
+    <iframe
+      src="https://calendar.google.com/calendar/embed?src=c_dea53cadb225a66421548a21cde0a5ce8cb14327b56a0d45280f897c1568570f%40group.calendar.google.com&ctz=America%2FLos_Angeles&mode=MONTH&showTitle=0&showNav=1&showPrint=0&showTabs=0&showCalendars=0"
+      width="100%"
+      height="500"
+      frameborder="1">
+    </iframe>
+
+    <hr>
+
+    <h2>Suggested Donations</h2>
+    <p>As a nonprofit, we operate on a donation basis. Below are our suggested amounts, but please give what you can.</p>
+
+    <table border="1" cellpadding="8">
+      <tr>
+        <td>Monthly Unlimited</td>
+        <td>$150</td>
+        <td>Unlimited classes for one month</td>
+      </tr>
+      <tr>
+        <td>10-Class Pass</td>
+        <td>$120</td>
+        <td>Valid for 3 months</td>
+      </tr>
+      <tr>
+        <td>5-Class Pass</td>
+        <td>$65</td>
+        <td>Valid for 2 months</td>
+      </tr>
+      <tr>
+        <td>Drop-in</td>
+        <td>$15</td>
+        <td>Single class</td>
+      </tr>
+    </table>
+
+    <br>
+    <p><a href="https://www.zeffy.com/YOUR_ORG_PAGE" target="_blank">[Donate Now]</a></p>
+
+    <hr>
+
+    <h2>Contact</h2>
+
+    <p>
+      <b>Join our newsletter to stay up to date!</b><br>
+      Reach out to sign up or with any questions:<br>
+      <a href="mailto:jillian@missionrootsyoga.org">jillian@missionrootsyoga.org</a>
+    </p>
+
+    <p>
+      <b>Location:</b><br>
+      Our classes are held at Dance Mission Theater<br>
+      3316 24th Street, San Francisco, CA 94110
+    </p>
+
+    <h3>Map</h3>
+    <iframe
+      src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d6309.1938009730175!2d-122.4195!3d37.7526!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x808f7e40b6c2e6ef%3A0xf205107fc3f6c2d6!2sDance%20Mission%20Theater!5e0!3m2!1sen!2sus!4v1793854204549!5m2!1sen!2sus"
+      width="100%"
+      height="450"
+      style="border:0;"
+      allowfullscreen=""
+      loading="lazy"
+      referrerpolicy="strict-origin-when-cross-origin">
+    </iframe>
+
+    <hr>
+
+    <p>
+      Mission Roots Yoga is a 501(c)(3) nonprofit organization.<br>
+      &copy; 2026 Mission Roots Yoga
+    </p>
+  </main>
+
+  <style>
+    .sparkle {
+      position: fixed;
+      pointer-events: none;
+      font-size: 12px;
+      animation: sparkle-fade 2s ease-out forwards;
+      z-index: 9999;
+    }
+    @keyframes sparkle-fade {
+      0% { opacity: 1; transform: scale(1) rotate(0deg); }
+      100% { opacity: 0; transform: scale(0.5) rotate(180deg) translateY(-20px); }
+    }
+    #bouncing-yoga {
+      position: fixed;
+      font-family: Arial Black, sans-serif;
+      font-size: 24px;
+      font-weight: bold;
+      color: #ff69b4;
+      text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+      pointer-events: none;
+      z-index: 9998;
+    }
+  </style>
+
+  <script>
+    const sparkles = ['✦', '✧', '✶', '✷', '✸', '✹', '⋆', '★'];
+    const colors = ['#ff6b6b', '#ffd93d', '#6bcb77', '#4d96ff', '#ff6bd6', '#c9b1ff'];
+
+    let lastSparkle = 0;
+
+    document.addEventListener('mousemove', function(e) {
+      const now = Date.now();
+      if (now - lastSparkle < 50) return;
+      lastSparkle = now;
+
+      createSparkle(e.clientX, e.clientY);
+    });
+
+    function createSparkle(x, y) {
+      const sparkle = document.createElement('div');
+      sparkle.className = 'sparkle';
+      sparkle.textContent = sparkles[Math.floor(Math.random() * sparkles.length)];
+      sparkle.style.left = (x + (Math.random() - 0.5) * 20) + 'px';
+      sparkle.style.top = (y + (Math.random() - 0.5) * 20) + 'px';
+      sparkle.style.color = colors[Math.floor(Math.random() * colors.length)];
+      sparkle.style.fontSize = (8 + Math.random() * 12) + 'px';
+
+      document.body.appendChild(sparkle);
+      setTimeout(() => sparkle.remove(), 2000);
+    }
+
+    // Bouncing YOGA
+    const bouncingYoga = document.createElement('div');
+    bouncingYoga.id = 'bouncing-yoga';
+    bouncingYoga.textContent = 'YOGA';
+    document.body.appendChild(bouncingYoga);
+
+    let posX = 100;
+    let posY = 100;
+    let velX = 0.8;
+    let velY = 0.8;
+    let lastYogaSparkle = 0;
+
+    function animateBounce() {
+      posX += velX;
+      posY += velY;
+
+      const width = bouncingYoga.offsetWidth;
+      const height = bouncingYoga.offsetHeight;
+
+      if (posX <= 0 || posX + width >= window.innerWidth) {
+        velX *= -1;
+        bouncingYoga.style.color = colors[Math.floor(Math.random() * colors.length)];
+      }
+      if (posY <= 0 || posY + height >= window.innerHeight) {
+        velY *= -1;
+        bouncingYoga.style.color = colors[Math.floor(Math.random() * colors.length)];
+      }
+
+      bouncingYoga.style.left = posX + 'px';
+      bouncingYoga.style.top = posY + 'px';
+
+      // Leave sparkle trail
+      const now = Date.now();
+      if (now - lastYogaSparkle > 100) {
+        createSparkle(posX + width / 2, posY + height / 2);
+        lastYogaSparkle = now;
+      }
+
+      requestAnimationFrame(animateBounce);
+    }
+
+    animateBounce();
+  </script>
+</body>
+</html>
